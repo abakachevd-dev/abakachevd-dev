@@ -1,6 +1,6 @@
 # Hi, I'm Damir
 
-Cybersecurity enthusiast building hands-on projects in email security, detection engineering, and risk assessment. [Add one sentence about your background or what you're studying.]
+Cybersecurity enthusiast building hands-on projects in email security, detection engineering, and risk assessment.
 
 ## Projects
 
